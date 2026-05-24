@@ -1,4 +1,4 @@
-"""CommLab package."""
+"""CommLab package 入口。"""
 
 __all__ = ["__version__"]
 

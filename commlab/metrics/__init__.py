@@ -1,1 +1,1 @@
-"""Communication quality metrics."""
+"""通信质量指标。"""

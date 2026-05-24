@@ -1,17 +1,17 @@
 # CommLab
 
-CommLab is an interactive communication algorithm lab for learning and prototyping digital communication systems.
+CommLab 是一个用于学习和原型验证数字通信系统的交互式通信算法实验室。
 
-It helps users visualize and understand:
+它帮助用户通过可视化方式理解：
 
-- BPSK / QPSK / QAM modulation
-- AWGN and Rayleigh channels
-- Constellation diagrams
-- BER curves
+- BPSK / QPSK / QAM 调制
+- AWGN 和 Rayleigh 信道
+- 星座图
+- BER 曲线
 - EVM and SNR
-- OFDM, synchronization, channel estimation, and MIMO in future releases
+- 后续版本中的 OFDM、同步、信道估计和 MIMO
 
-## Quick Start
+## 快速开始
 
 ```bash
 python -m venv .venv
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 
-## Development
+## 本地开发
 
 ```bash
 pytest
@@ -28,30 +28,30 @@ ruff check .
 ruff format .
 ```
 
-## MVP Features
+## MVP 功能
 
-- BPSK / QPSK / 16QAM modulation and demodulation
-- AWGN channel
-- Rayleigh flat fading channel
-- BER / SER / EVM metrics
-- Interactive constellation visualization
-- BER vs SNR curve
-- Streamlit local demo
+- BPSK / QPSK / 16QAM 调制与解调
+- AWGN 信道
+- Rayleigh 平坦衰落信道
+- BER / SER / EVM 指标
+- 交互式星座图可视化
+- BER vs SNR 曲线
+- Streamlit 本地 Demo
 
-The first scaffold only sets up the package, dependency files, a minimal Streamlit page, and a smoke test. Algorithm implementations will be added in focused follow-up tasks.
+当前初始骨架只包含 package 结构、依赖文件、最小 Streamlit 页面和 smoke test。具体算法实现会在后续小任务中逐步加入。
 
-## Roadmap
+## 路线图
 
-- Phase 1: Digital modulation and channel visualization
-- Phase 2: OFDM basic transceiver
-- Phase 3: Synchronization and channel estimation
-- Phase 4: MIMO and beamforming
-- Phase 5: SDR / IQ signal analysis
+- Phase 1：数字调制与信道可视化
+- Phase 2：OFDM 基础收发链路
+- Phase 3：同步与信道估计
+- Phase 4：MIMO 与波束成形
+- Phase 5：SDR / IQ 信号分析
 
-## Target Users
+## 目标用户
 
-- Communication engineering students
-- DSP and wireless communication learners
-- Communication algorithm job seekers
-- SDR hobbyists
-- Wireless/IoT engineers
+- 通信工程学生
+- DSP 和无线通信学习者
+- 通信算法求职者
+- SDR 爱好者
+- 无线/IoT 工程师

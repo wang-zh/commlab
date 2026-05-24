@@ -1,1 +1,1 @@
-"""Visualization helpers."""
+"""可视化辅助模块。"""
