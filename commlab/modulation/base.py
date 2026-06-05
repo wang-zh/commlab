@@ -31,6 +31,8 @@ def validate_binary_bits(bits: NDArray[np.integer]) -> NDArray[np.uint8]:
     bit_array = np.asarray(bits)
     if bit_array.ndim != 1:
         raise ValueError("bits 必须是一维数组")
+    if bit_array.size == 0:
+        raise ValueError("bits 不能为空")
     if not np.all((bit_array == 0) | (bit_array == 1)):
         raise ValueError("bits 只能包含 0 和 1")
     return bit_array.astype(np.uint8, copy=False)

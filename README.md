@@ -17,28 +17,38 @@ CommLab 是一个用于学习和原型验证数字通信系统的交互式通信
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 ```
 
 ## 本地开发
 
 ```bash
-pytest
-ruff check .
-ruff format .
+python -m pytest -q
+python -m ruff check .
+python -m ruff format --check .
+```
+
+## 示例脚本
+
+```bash
+python examples/qpsk_awgn.py
+python examples/ber_curve_awgn.py
 ```
 
 ## MVP 功能
 
 - BPSK / QPSK / 16QAM 调制与解调
 - AWGN 信道
-- Rayleigh 平坦衰落信道
 - BER / SER / EVM 指标
 - 交互式星座图可视化
 - BER vs SNR 曲线
+- 接收信号时域波形
 - Streamlit 本地 Demo
 
-当前初始骨架只包含 package 结构、依赖文件、最小 Streamlit 页面和 smoke test。具体算法实现会在后续小任务中逐步加入。
+## 当前限制
+
+- 当前只支持 AWGN 信道。
+- 暂不支持 Rayleigh、OFDM、同步、信道估计、MIMO 或 SDR/IQ 文件分析。
 
 ## 路线图
 
